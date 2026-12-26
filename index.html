@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Modest Muse — elegant modest fashion inspiration, hijab styling, abayas and timeless outfits.">
+<title>Modest Muse | Grace in Every Detail</title>
+<style>
+:root{--ink:#302820;--muted:#786d61;--cream:#f7f3ed;--sand:#e8ded1;--clay:#a77f68;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+a{color:inherit;text-decoration:none}.top{background:#302820;color:#f8f2e9;text-align:center;padding:10px 16px;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 7%;background:var(--cream);gap:20px}
+.logo{font-size:27px;letter-spacing:2px}.logo span{color:var(--clay);font-style:italic}
+nav{display:flex;gap:26px;font:12px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
+nav a:hover{color:var(--clay)}.menu{display:none}
+.hero{min-height:590px;display:grid;grid-template-columns:1.02fr .98fr;background:#e8ded1}
+.hero-copy{padding:90px 10% 70px 14%;display:flex;flex-direction:column;justify-content:center}
+.kicker{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--clay)}
+h1{font-size:clamp(48px,6vw,82px);line-height:.98;font-weight:normal;margin:22px 0}
+.hero p{font-size:18px;line-height:1.8;color:#66594d;max-width:440px}
+.btn{display:inline-block;background:var(--ink);color:white;padding:16px 25px;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;margin-top:18px;width:max-content}
+.btn:hover{background:var(--clay)}
+.hero-art{min-height:520px;position:relative;overflow:hidden;background:linear-gradient(145deg,#c9b5a1,#8d7665)}
+.hero-art:before{content:"";position:absolute;width:54%;height:78%;left:23%;top:13%;border-radius:48% 48% 8% 8%;background:linear-gradient(115deg,#eee4d8 0 22%,#b39a84 22% 34%,#eee4d8 34% 65%,#9a7e69 65%);box-shadow:30px 25px 50px #51403355}
+.hero-art:after{content:"";position:absolute;width:20%;height:19%;left:40%;top:8%;border-radius:50% 50% 44% 44%;background:#6b5144;box-shadow:0 0 0 18px #d7c5b2}
+.art-caption{position:absolute;bottom:28px;right:30px;color:#fff;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+section{padding:78px 7%}.section-head{text-align:center;margin-bottom:42px}.section-head h2{font-size:42px;font-weight:normal;margin:12px 0}.section-head p{font:14px Arial,sans-serif;color:var(--muted);line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:#eee7de}.photo{height:330px;position:relative;overflow:hidden;background:linear-gradient(145deg,#d7c5b2,#a88e79)}
+.photo:before{content:"";position:absolute;inset:12% 22% 0;border-radius:45% 45% 0 0;background:linear-gradient(90deg,#d9c9b8,#f1e8dc 48%,#b39a84);box-shadow:18px 0 30px #6c574533}
+.photo.hijab{background:linear-gradient(145deg,#cbb9a6,#8e7768)}.photo.hijab:before{background:linear-gradient(90deg,#65564e,#a08a79 48%,#55483f)}
+.photo.occasion{background:linear-gradient(145deg,#dfd3c4,#a88b75)}.photo.occasion:before{background:linear-gradient(90deg,#8d6e5c,#ead9c7 48%,#9b7d69)}
+.card h3{font-size:25px;font-weight:normal;margin:18px 18px 8px}.card p{font:13px Arial,sans-serif;color:var(--muted);line-height:1.7;margin:0 18px 22px}
+.note{background:#e8ded1;text-align:center;padding:65px 15%}.note h2{font-size:38px;font-weight:normal;margin:12px}.note p{font-size:16px;line-height:1.8;color:#66594d}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.post{border-top:1px solid #cbbdaf;padding-top:20px}.post small{font:10px Arial,sans-serif;letter-spacing:2px;color:var(--clay);text-transform:uppercase}.post h3{font-size:24px;font-weight:normal;line-height:1.2}.post p{font:13px Arial,sans-serif;line-height:1.8;color:var(--muted)}
+footer{background:#302820;color:#f8f2e9;padding:50px 7%;text-align:center}footer .logo{margin-bottom:12px}footer p{font:12px Arial,sans-serif;color:#cbbdaf;line-height:1.8}footer a{text-decoration:underline}
+@media(max-width:760px){header{padding:18px 6%}nav{display:none}.menu{display:block;font:11px Arial,sans-serif;letter-spacing:1px}.hero{grid-template-columns:1fr}.hero-copy{padding:65px 8%}.hero-art{min-height:390px}.cards,.posts{grid-template-columns:1fr}.photo{height:290px}section{padding:58px 7%}.note{padding:55px 8%}.section-head h2{font-size:34px}}
+</style>
+</head>
+<body>
+<div class="top">A thoughtful edit of timeless, modest style</div>
+<header>
+  <a class="logo" href="#">MODEST <span>MUSE</span></a>
+  <nav><a href="#style">Style</a><a href="#journal">The Journal</a><a href="#about">Our Story</a><a href="#contact">Contact</a></nav>
+  <a class="menu" href="#style">EXPLORE ↓</a>
+</header>
+<main>
+<section class="hero" style="padding:0">
+  <div class="hero-copy">
+    <div class="kicker">Elegance, with intention</div>
+    <h1>Grace in<br>every detail.</h1>
+    <p>Discover considered outfit ideas, beautiful layers and timeless inspiration for a modest wardrobe that feels entirely your own.</p>
+    <a class="btn" href="#style">Discover your style</a>
+  </div>
+  <div class="hero-art" role="img" aria-label="Abstract illustration in warm neutral tones representing modest fashion">
+    <div class="art-caption">The art of dressing thoughtfully</div>
+  </div>
+</section>
+<section id="style">
+  <div class="section-head"><div class="kicker">Find your inspiration</div><h2>Style, your way</h2><p>Easy inspiration for everyday moments and occasions worth remembering.</p></div>
+  <div class="cards">
+    <article class="card"><div class="photo"></div><h3>Everyday elegance</h3><p>Relaxed silhouettes, soft neutrals and effortless outfit combinations.</p></article>
+    <article class="card"><div class="photo hijab"></div><h3>Hijab & layers</h3><p>Colour pairings, fabric ideas and graceful ways to style your layers.</p></article>
+    <article class="card"><div class="photo occasion"></div><h3>Occasion dressing</h3><p>Thoughtful looks for celebrations, gatherings and special days.</p></article>
+  </div>
+</section>
+<section class="note" id="about">
+  <div class="kicker">The Modest Muse philosophy</div>
+  <h2>Covered in confidence.<br>Styled with personality.</h2>
+  <p>Modest style is personal. We believe getting dressed should feel joyful, comfortable and true to you. Here you'll find ideas to help you build a wardrobe with intention, creativity and confidence.</p>
+</section>
+<section id="journal">
+  <div class="section-head"><div class="kicker">Read & be inspired</div><h2>From the journal</h2><p>Helpful guides and fresh ideas for your modest wardrobe.</p></div>
+  <div class="posts">
+    <article class="post"><small>Wardrobe guide</small><h3>5 timeless pieces for a versatile modest wardrobe</h3><p>Start with useful staples that mix and match across seasons. Add your own colours, textures and finishing touches.</p></article>
+    <article class="post"><small>Hijab styling</small><h3>Choosing hijab colours that complement your outfits</h3><p>Explore tonal dressing, soft contrasts and simple colour combinations to make getting ready easier.</p></article>
+    <article class="post"><small>Everyday style</small><h3>How to create elegant outfits with simple layers</h3><p>Balance proportions and textures to create comfortable looks that feel polished without feeling complicated.</p></article>
+  </div>
+</section>
+</main>
+<footer id="contact">
+  <div class="logo">MODEST <span>MUSE</span></div>
+  <p>Modest fashion inspiration for every day.</p>
+  <p>Contact: hello@yourwebsite.com<br><a href="#about">About</a> &nbsp;·&nbsp; <a href="#journal">Journal</a> &nbsp;·&nbsp; <a href="#">Privacy Policy</a></p>
+  <p>© 2026 Modest Muse. Replace this contact email and add your own privacy policy before publishing.</p>
+</footer>
+</body>
+</html>
